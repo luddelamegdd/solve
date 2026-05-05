@@ -1,0 +1,5 @@
+[versions]
+presence = "3.1.2"
+
+[libraries]
+presence = { module = "io.ktor:ktor-server-content-negotiation", version.ref = "presence" }
